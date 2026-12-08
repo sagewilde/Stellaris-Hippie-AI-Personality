@@ -46,28 +46,7 @@ peaceful_counterculture = {
 	}
 
 	allow = {
-		is_country_type = default
-		OR = {
-			has_trait = "trait_docile"
-			has_trait = "trait_conservational"
-		}
-		OR = {
-			has_trait = "trait_deviants"
-			has_trait = "trait_sedentary"
-		}
-		has_ethic = "ethic_fanatic_pacifist"
-		is_green = yes
-		NOR = {
-			is_xenophobe = yes
-			is_authoritarian = yes
-			is_capitalism = yes
-		}
-		NOR = {
-			has_authority = auth_imperial
-			has_authority = auth_dictatorial
-			has_authority = auth_corporate
-		}
-		NOT = { has_murderous_civic_or_origin = yes }
+		is_valid_peaceful_counterculture = yes
 	}
 	weight_modifier = {
 		weight = 1000
